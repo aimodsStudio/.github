@@ -10,7 +10,7 @@
 [![Forge](https://img.shields.io/badge/Loader-Forge-red)](https://files.minecraftforge.net)
 [![Fabric](https://img.shields.io/badge/Fabric-Planned-blue)](https://fabricmc.net)
 [![Email](https://img.shields.io/badge/Email-aimodsstudio%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:aimodsstudio@gmail.com)
-[![!!!MDK!!!](https://img.shields.io/badge/GitHub-aimodsStudio-181717?logo=github&logoColor=white)](https://github.com/aimodsStudio/aistudio-mdk)
+[![!!!MDK!!!](https://img.shields.io/badge/GitHub-mdk-181717?logo=github&logoColor=white)](https://github.com/aimodsStudio/aistudio-mdk)
 
 [Русский](#русский) · [English](#english)
 
